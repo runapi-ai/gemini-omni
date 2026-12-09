@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.4.1](https://github.com/runapi-ai/gemini-omni/releases/tag/v0.4.1) - 2026-12-09
+
+### Changed
+- Update the Gemini Omni skill description to include Flash 1.1, Flash 1.2, and video extension tasks.
+
+
 ## [v0.4.0](https://github.com/runapi-ai/gemini-omni/releases/tag/v0.4.0) - 2026-11-30
 
 ### Added

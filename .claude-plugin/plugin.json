@@ -3,8 +3,6 @@
   "version": "0.4.1",
   "description": "RunAPI Gemini Omni skill for audio, character, and video workflows in Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/gemini-omni/SKILL.md"
-    }
+    "./skills/gemini-omni"
   ]
 }
